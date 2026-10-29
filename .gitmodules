@@ -1,0 +1,3 @@
+[submodule "xeno-bdat-hash"]
+	path = xeno-bdat-hash
+	url = https://github.com/luminisward/xeno-bdat-hash.git

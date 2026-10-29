@@ -32,7 +32,7 @@ PREFIX_RULES = [
     (r'^EVT_',         ('任务', 'EVT 事件表')),
     (r'^RSC_',         ('资源', 'RSC 资源表')),
     (r'^VO',           ('资源', 'VO 语音')),
-    (r'^AMB_',         ('资源', 'AMB 环境')),
+    (r'^AMB_',         ('系统', 'AMB Amiibo')),
     (r'^CHR_',         ('角色', 'CHR 角色表')),
     (r'^Challenge',    ('角色', 'Challenge 挑战')),
     (r'^[Gg][Mm][Kk]', ('场景机关', 'GMK 机关')),

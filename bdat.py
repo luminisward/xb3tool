@@ -1928,7 +1928,9 @@ class XC3Resolver(CrossReferenceResolver):
                      'FLD_ConditionTutorial',
                      'FLD_ConditionPcLv',
                      'FLD_ConditionClassLv',
-                     '0186E651')
+                     '0186E651',
+                     # Hero Records missions (unlocked by clearing mission N).
+                     '4B5D9F26')
         return tables[table_map[type-1]]
 
     def lookup_condition_quest(tables, table, row, field_idx, id, ref):

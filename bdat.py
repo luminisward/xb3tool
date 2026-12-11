@@ -2800,6 +2800,7 @@ class XC3Resolver(CrossReferenceResolver):
             row_name='MsgName'),
         'FLD_InfoList': TableInfo(
             {'Name': TextRef('CA2198EC'),
+             'Place': FieldRef('FLD_ColonyList'),
              'EventName': refset_event_name,
              'PieceID1': refset_item,
              'PieceID2': refset_item,
